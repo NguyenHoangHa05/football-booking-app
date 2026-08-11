@@ -1,0 +1,36 @@
+{
+  "name": "football-app",
+  "version": "1.0.0",
+  "description": "Football Booking App - Book football fields and find matches",
+  "main": "backend/server.js",
+  "scripts": {
+    "backend": "node backend/server.js",
+    "backend:dev": "nodemon backend/server.js",
+    "frontend": "npm start --prefix frontend",
+    "frontend:build": "npm run build --prefix frontend",
+    "dev": "concurrently \"npm run backend:dev\" \"npm start --prefix frontend\"",
+    "start": "node backend/server.js"
+  },
+  "keywords": [
+    "football",
+    "booking",
+    "sports",
+    "vietnam"
+  ],
+  "author": "",
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "body-parser": "^1.20.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "jsonwebtoken": "^9.0.2",
+    "mysql2": "^3.6.5"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2",
+    "nodemon": "^3.0.2"
+  }
+}
